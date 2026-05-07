@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cat Cafe</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.css" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header id="master-header">
+        <div class="head-left">
+            <img src="images/hero-cat.png" alt="Cat Cafe Logo">
+            <h1 class="logo-text">Cat Cafe</h1>
+        </div>
+
+        <button class="nav-toggle" aria-label="Toggle navigation">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav class="nav-links">
+            <ul>
+                <li><a href="#hero-section">Home</a></li>
+                <li><a href="#features-section">Residents</a></li>
+                <li><a href="#testimonials-section">Reviews</a></li>
+                <li><a href="#gallery-section">Gallery</a></li>
+                <li><a href="#contact-section">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="head-right">
+            <a href="#" class="account-link">New Account</a>
+            <div class="button-box">
+                <button>Sign In</button>
+            </div>
+        </div>
+    </header>
+
+    <main id="master-content">
+
+        <!-- ========== HERO ========== -->
+        <section id="hero-section">
+            <div class="hero-container">
+                <div class="content" data-aos="fade-right">
+                    <span class="eyebrow">🐾 Welcome to Cat Cafe</span>
+                    <h1>Team of<br><em>Talented</em> Felines</h1>
+                    <p>We are a team of talented designers making websites and serving the finest catnip lattes. Come stay a while.</p>
+                    <div class="button-box hero-btn">
+                        <button>Get Started</button>
+                    </div>
+                </div>
+                <div class="image" data-aos="zoom-in">
+                    <img src="images/hero-cat.png" alt="Hero Cat">
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== FEATURES ========== -->
+        <section id="features-section">
+            <div class="container">
+                <div class="title" data-aos="fade-up">
+                    <span class="eyebrow">Meet the team</span>
+                    <h2>Our <em>Top Designers</em></h2>
+                </div>
+                <div class="foods">
+                    <div class="card" data-aos="fade-up" data-aos-delay="100">
+                        <img src="images/cat1.png" alt="Oliver">
+                        <div class="discription">
+                            <h3>The Sleepy Ginger</h3>
+                            <p>Nap expert and chin-scratch enthusiast.</p>
+                            <p class="personality">Trait: Playful</p>
+                        </div>
+                    </div>
+                    <div class="card" data-aos="fade-up" data-aos-delay="200">
+                        <img src="images/cat2.png" alt="Luna">
+                        <div class="discription">
+                            <h3>Moonlight Shadow</h3>
+                            <p>Sophisticated vocal specialist.</p>
+                            <p class="personality">Trait: Energetic</p>
+                        </div>
+                    </div>
+                    <div class="card" data-aos="fade-up" data-aos-delay="300">
+                        <img src="images/cat3.png" alt="Simba">
+                        <div class="discription">
+                            <h3>Patches the Queen</h3>
+                            <p>Observation specialist and royalty.</p>
+                            <p class="personality">Trait: Calm</p>
+                        </div>
+                    </div>
+                    <div class="card" data-aos="fade-up" data-aos-delay="400">
+                        <img src="images/cat4.png" alt="Sir Pounce">
+                        <div class="discription">
+                            <h3>Sir Pounce-a-lot</h3>
+                            <p>Gala-ready tuxedo hunter.</p>
+                            <p class="personality">Trait: Curious</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== TESTIMONIALS ========== -->
+        <section id="testimonials-section">
+            <div class="container" data-aos="fade-up">
+                <div class="title">
+                    <span class="eyebrow">What clients say</span>
+                    <h2>Client <em>Love</em></h2>
+                </div>
+
+                <div class="testimonials-wrapper">
+                    <article class="review active">
+                        <div class="button-container">
+                            <button class="prev-btn"><i class="fas fa-chevron-left"></i></button>
+                            <div class="img-container"><img src="images/cat1.png" class="person-img" alt="Cat 1"></div>
+                            <button class="next-btn"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        <h4 class="author">Oliver</h4>
+                        <p class="job">Chief Lap Warmer</p>
+                        <p class="info">"Oliver specializes in forced cuddles. Expect him to be in your lap within 30 seconds."</p>
+                        <button class="random-btn">surprise me!</button>
+                    </article>
+
+                    <article class="review">
+                        <div class="button-container">
+                            <button class="prev-btn"><i class="fas fa-chevron-left"></i></button>
+                            <div class="img-container"><img src="images/cat2.png" class="person-img" alt="Cat 2"></div>
+                            <button class="next-btn"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        <h4 class="author">Luna</h4>
+                        <p class="job">Expert Biscuit Maker</p>
+                        <p class="info">"Luna takes her kneading seriously. She has a 5-star rating for her soft paw technique."</p>
+                        <button class="random-btn">surprise me!</button>
+                    </article>
+
+                    <article class="review">
+                        <div class="button-container">
+                            <button class="prev-btn"><i class="fas fa-chevron-left"></i></button>
+                            <div class="img-container"><img src="images/cat3.png" class="person-img" alt="Cat 3"></div>
+                            <button class="next-btn"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        <h4 class="author">Simba</h4>
+                        <p class="job">Window Security</p>
+                        <p class="info">"A dedicated lookout. Simba spends his days watching the world through the glass."</p>
+                        <button class="random-btn">surprise me!</button>
+                    </article>
+
+                    <article class="review">
+                        <div class="button-container">
+                            <button class="prev-btn"><i class="fas fa-chevron-left"></i></button>
+                            <div class="img-container"><img src="images/cat4.png" class="person-img" alt="Cat 4"></div>
+                            <button class="next-btn"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        <h4 class="author">Bella</h4>
+                        <p class="job">Treat Inspector</p>
+                        <p class="info">"Always first to the treat jar. Bella has an uncanny nose for incoming snacks."</p>
+                        <button class="random-btn">surprise me!</button>
+                    </article>
+
+                    <article class="review">
+                        <div class="button-container">
+                            <button class="prev-btn"><i class="fas fa-chevron-left"></i></button>
+                            <div class="img-container"><img src="images/cat5.png" class="person-img" alt="Cat 5"></div>
+                            <button class="next-btn"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        <h4 class="author">Milo</h4>
+                        <p class="job">Head of Zoomies</p>
+                        <p class="info">"Fastest cat in the cafe after hours. Milo holds the unofficial lap record."</p>
+                        <button class="random-btn">surprise me!</button>
+                    </article>
+
+                    <article class="review">
+                        <div class="button-container">
+                            <button class="prev-btn"><i class="fas fa-chevron-left"></i></button>
+                            <div class="img-container"><img src="images/cat6.png" class="person-img" alt="Cat 6"></div>
+                            <button class="next-btn"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        <h4 class="author">Chloe</h4>
+                        <p class="job">Napper</p>
+                        <p class="info">"Mastered 45 sleeping positions and counting. A true professional at the art of rest."</p>
+                        <button class="random-btn">surprise me!</button>
+                    </article>
+
+                    <article class="review">
+                        <div class="button-container">
+                            <button class="prev-btn"><i class="fas fa-chevron-left"></i></button>
+                            <div class="img-container"><img src="images/cat7.png" class="person-img" alt="Cat 7"></div>
+                            <button class="next-btn"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        <h4 class="author">Jasper</h4>
+                        <p class="job">Ambush Lead</p>
+                        <p class="info">"Watch your shoelaces. Jasper has claimed 47 victims and shows no signs of stopping."</p>
+                        <button class="random-btn">surprise me!</button>
+                    </article>
+
+                    <article class="review">
+                        <div class="button-container">
+                            <button class="prev-btn"><i class="fas fa-chevron-left"></i></button>
+                            <div class="img-container"><img src="images/cat8.png" class="person-img" alt="Cat 8"></div>
+                            <button class="next-btn"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        <h4 class="author">Sophie</h4>
+                        <p class="job">Customer Relations</p>
+                        <p class="info">"Greets everyone with a head-butt. Sophie's approval rating is at an all-time high."</p>
+                        <button class="random-btn">surprise me!</button>
+                    </article>
+
+                    <article class="review">
+                        <div class="button-container">
+                            <button class="prev-btn"><i class="fas fa-chevron-left"></i></button>
+                            <div class="img-container"><img src="images/cat9.png" class="person-img" alt="Cat 9"></div>
+                            <button class="next-btn"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        <h4 class="author">Felix</h4>
+                        <p class="job">Yarn Architect</p>
+                        <p class="info">"Creates chaos with yarn. Felix's installations are impossible to ignore."</p>
+                        <button class="random-btn">surprise me!</button>
+                    </article>
+
+                    <article class="review">
+                        <div class="button-container">
+                            <button class="prev-btn"><i class="fas fa-chevron-left"></i></button>
+                            <div class="img-container"><img src="images/cat10.png" class="person-img" alt="Cat 10"></div>
+                            <button class="next-btn"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        <h4 class="author">Cleo</h4>
+                        <p class="job">Shadow</p>
+                        <p class="info">"Watching you from the high shelf. Cleo sees all and judges silently."</p>
+                        <button class="random-btn">surprise me!</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== GALLERY ========== -->
+        <section id="gallery-section">
+            <div class="container">
+                <div class="title" data-aos="fade-up">
+                    <span class="eyebrow">Our portfolio</span>
+                    <h2>Feline <em>Portfolios</em></h2>
+                </div>
+                <div class="gallery-grid">
+                    <div class="gallery-card" data-aos="zoom-in" data-aos-delay="50"><div class="gallery-image"><a href="images/cat1.png" data-fancybox="gallery"><img src="images/cat1.png" alt="Cat 1"></a></div></div>
+                    <div class="gallery-card" data-aos="zoom-in" data-aos-delay="100"><div class="gallery-image"><a href="images/cat2.png" data-fancybox="gallery"><img src="images/cat2.png" alt="Cat 2"></a></div></div>
+                    <div class="gallery-card" data-aos="zoom-in" data-aos-delay="150"><div class="gallery-image"><a href="images/cat3.png" data-fancybox="gallery"><img src="images/cat3.png" alt="Cat 3"></a></div></div>
+                    <div class="gallery-card" data-aos="zoom-in" data-aos-delay="200"><div class="gallery-image"><a href="images/cat4.png" data-fancybox="gallery"><img src="images/cat4.png" alt="Cat 4"></a></div></div>
+                    <div class="gallery-card" data-aos="zoom-in" data-aos-delay="250"><div class="gallery-image"><a href="images/cat5.png" data-fancybox="gallery"><img src="images/cat5.png" alt="Cat 5"></a></div></div>
+                    <div class="gallery-card" data-aos="zoom-in" data-aos-delay="300"><div class="gallery-image"><a href="images/cat6.png" data-fancybox="gallery"><img src="images/cat6.png" alt="Cat 6"></a></div></div>
+                    <div class="gallery-card" data-aos="zoom-in" data-aos-delay="350"><div class="gallery-image"><a href="images/cat7.png" data-fancybox="gallery"><img src="images/cat7.png" alt="Cat 7"></a></div></div>
+                    <div class="gallery-card" data-aos="zoom-in" data-aos-delay="400"><div class="gallery-image"><a href="images/cat8.png" data-fancybox="gallery"><img src="images/cat8.png" alt="Cat 8"></a></div></div>
+                    <div class="gallery-card" data-aos="zoom-in" data-aos-delay="450"><div class="gallery-image"><a href="images/cat9.png" data-fancybox="gallery"><img src="images/cat9.png" alt="Cat 9"></a></div></div>
+                    <div class="gallery-card" data-aos="zoom-in" data-aos-delay="500"><div class="gallery-image"><a href="images/cat10.png" data-fancybox="gallery"><img src="images/cat10.png" alt="Cat 10"></a></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== CONTACT ========== -->
+        <section id="contact-section">
+            <div class="container" data-aos="fade-up">
+                <div class="title">
+                    <span class="eyebrow">Say hello</span>
+                    <h2>Contact <em>Us</em></h2>
+                    <p class="title-sub">Reach out and we'll get back to you as soon as possible.</p>
+                </div>
+
+                <div class="contact-wrapper">
+                    <div class="contact-detail--col">
+                        <h3>Let's Connect</h3>
+                        <p class="contact-paraph">We're located in the heart of the tech district. Drop by for a catnip latte anytime.</p>
+                        <div class="icons">
+                            <div class="detail-icon">
+                                <i class="fa-solid fa-mobile-screen-button"></i>
+                                <div class="info-icon">
+                                    <small>Phone</small>
+                                    <p class="info-detail">+1 305-605-9161</p>
+                                </div>
+                            </div>
+                            <div class="detail-icon">
+                                <i class="fa-regular fa-envelope"></i>
+                                <div class="info-icon">
+                                    <small>Email</small>
+                                    <p class="info-detail">meow@mcbrain.com</p>
+                                </div>
+                            </div>
+                            <div class="detail-icon">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <div class="info-icon">
+                                    <small>Address</small>
+                                    <p class="info-detail">48696 Feline Mountains, ID</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form--col">
+                        <form action="#" onsubmit="return false;">
+                            <div class="first-row--form">
+                                <input type="text" id="name" name="name" placeholder="Your name" required>
+                                <input type="email" id="email" name="email" placeholder="Your email" required>
+                            </div>
+                            <div class="second-row--form">
+                                <input type="text" id="subject" name="subject" placeholder="Subject">
+                                <textarea name="message" id="message" cols="30" rows="5" placeholder="Your message…"></textarea>
+                                <div class="button-box form-btn">
+                                    <button type="submit">Send Message</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="master-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <img src="images/hero-cat.png" alt="Cat Cafe Logo">
+                <span class="logo-text">Cat Cafe</span>
+            </div>
+            <p class="footer-copy">© 2025 Cat Cafe. All rights reserved.</p>
+            <div class="footer-socials">
+                <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
